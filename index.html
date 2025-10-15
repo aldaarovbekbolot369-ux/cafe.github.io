@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Cozy Bean — Кафе</title>
+
+  <!-- ⚠ Без meta viewport -->
+  <!-- ⚠ Много шрифтов без display=swap -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=block" rel="stylesheet">
+  
+  <!-- ⚠ CSS блокирует загрузку -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <!-- ⚠ JS без defer -->
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__wrap">
+      <div class="logo">☕ Cozy <strong>Bean</strong></div>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__wrap">
+        <div class="hero__text">
+          <h1>Добро пожаловать в Cozy Bean</h1>
+          <p>Кофе с душой, уют и свежая выпечка каждый день.</p>
+          <a href="menu.html" class="btn">Посмотреть меню</a>
+        </div>
+        <!-- ⚠ Большое изображение без lazy и размеров -->
+        <img src="assets/img/dess.jpg" alt="Кофе и десерт">
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container features__grid">
+        <div class="card">
+          <h3>Лучшие зерна</h3>
+          <p>Только отборные сорта кофе из Бразилии и Эфиопии.</p>
+        </div>
+        <div class="card">
+          <h3>Свежая выпечка</h3>
+          <p>Ежедневно готовим десерты и круассаны на месте.</p>
+        </div>
+        <div class="card">
+          <h3>Уют и Wi-Fi</h3>
+          <p>Идеальное место для встреч, работы и отдыха.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Cozy Bean — Кофе. Выпечка. Атмосфера.</p>
+    </div>
+  </footer>
+</body>
+</html>
